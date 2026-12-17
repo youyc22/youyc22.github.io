@@ -41,8 +41,8 @@ main:
 
   - title: "Post-Trained MoE Can Skip Half Experts via Self-Distillation"
     authors: Xingtai Lv<sup>†</sup>, Li Sheng<sup>†</sup>, Kaiyan Zhang<sup>†</sup>, <strong>Yichen You</strong>, Siyan Gao, Xueheng Luo, Yuxin Zuo, Yuchen Fan, Junlin Yang, Ganqu Cui, Bingning Wang, Fan Yang, Youbang Sun, Ning Ding, Bowen Zhou
-    conference_short: arXiv 2026
-    conference: arXiv preprint, 2026.
+    conference_short: ICLR 2027
+    conference: ICLR 2027.
     code: https://github.com/TsinghuaC3I/ZEDA
     pdf: https://arxiv.org/abs/2605.18643
     bibtex: 
