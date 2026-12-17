@@ -1,0 +1,68 @@
+# view: [longitude, latitude, zoom]. Places: [name, longitude, latitude].
+# map is the local boundary file stem. pin optionally overrides the overview location.
+# Set total when the list is incomplete. Without places, only the country is marked.
+- country: China
+  map: cn
+  view: [104.5, 36, 2.24]
+  pin: [116, 34]
+  places:
+    # Matched to the highlighted areas. Labels partly cover Zhangjiakou, Xianyang and Weinan.
+    - ["Ankang", 109.029, 32.690]  # 安康市
+    - ["Baishan", 126.428, 41.943]  # 白山市
+    - ["Baoding", 115.482, 38.868]  # 保定市
+    - ["Baotou", 109.840, 40.658]  # 包头市
+    - ["Beijing", 116.405, 39.905]  # 北京市
+    - ["Changchun", 125.325, 43.887]  # 长春市
+    - ["Chengdu", 104.066, 30.659]  # 成都市
+    - ["Chongqing", 106.505, 29.533]  # 重庆市
+    - ["Datong", 113.295, 40.090]  # 大同市
+    - ["Guangyuan", 105.830, 32.434]  # 广元市
+    - ["Guangzhou", 113.281, 23.125]  # 广州市
+    - ["Hanzhong", 107.029, 33.078]  # 汉中市
+    - ["Langfang", 116.704, 39.524]  # 廊坊市
+    - ["Nanjing", 118.767, 32.042]  # 南京市
+    - ["Neijiang", 105.066, 29.587]  # 内江市
+    - ["Qinhuangdao", 119.587, 39.943]  # 秦皇岛市
+    - ["Sanmenxia", 111.194, 34.777]  # 三门峡市
+    - ["Shanghai", 121.473, 31.232]  # 上海市
+    - ["Shenyang", 123.429, 41.797]  # 沈阳市
+    - ["Shenzhen", 114.086, 22.547]  # 深圳市
+    - ["Shijiazhuang", 114.502, 38.045]  # 石家庄市
+    - ["Tianjin", 117.190, 39.126]  # 天津市
+    - ["Weinan", 109.503, 34.499]  # 渭南市
+    - ["Xi'an", 108.948, 34.263]  # 西安市
+    - ["Xianyang", 108.705, 34.333]  # 咸阳市
+    - ["Xilingol", 116.091, 43.944]  # 锡林郭勒盟
+    - ["Xinxiang", 113.884, 35.303]  # 新乡市
+    - ["Yanbian", 129.513, 42.905]  # 延边朝鲜族自治州
+    - ["Yulin", 109.741, 38.290]  # 榆林市
+    - ["Zhangjiakou", 114.884, 40.812]  # 张家口市
+    - ["Zhengzhou", 113.665, 34.758]  # 郑州市
+    - ["Ziyang", 104.642, 30.122]  # 资阳市
+
+- country: South Korea
+  map: kr
+  view: [127.8, 36, 15]
+  pin: [127.8, 36.4]
+  total: 10
+
+- country: Singapore
+  map: sg
+  view: [103.82, 1.35, 235]
+  places:
+    - ["Singapore", 103.82, 1.35]
+
+- country: Indonesia
+  map: id
+  view: [118, -3, 2.34]
+  pin: [115.32, -8.54]
+  places:
+    - ["Gianyar, Bali", 115.32, -8.54]
+
+- country: Australia
+  map: au
+  view: [134, -26, 2.58]
+  pin: [151.24, -33.83]
+  total: 4
+  places:
+    - ["Mosman", 151.24, -33.83]

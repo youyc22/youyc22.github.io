@@ -1,0 +1,35 @@
+<section id="traveling" class="travel" aria-labelledby="travel-title">
+  <div class="travel-heading">
+    <h3 id="travel-title">Traveling</h3>
+    <span>{{ site.data.travel | size }} countries</span>
+  </div>
+  <img class="travel-preview" src="{{ '/assets/img/beyond-research/travel.webp' | relative_url }}" alt="My travel destinations in Asia and Australia" width="720" height="720" loading="lazy">
+  <div class="travel-map" hidden>
+    <canvas width="720" height="720" tabindex="0" role="img" aria-label="Globe of places I’ve visited. Drag or use the arrow keys to rotate."></canvas>
+    <div class="travel-hint" aria-hidden="true">Drag to rotate</div>
+    <div class="travel-tools">
+      <button type="button" data-action="out" aria-label="Zoom out" title="Zoom out">−</button>
+      <button type="button" data-action="in" aria-label="Zoom in" title="Zoom in">+</button>
+      <button type="button" data-action="reset" aria-label="Reset globe" title="Reset globe">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M3.5 10a9 9 0 1 1 2 8"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="travel-index">
+    {% for trip in site.data.travel %}
+    {% assign count = trip.total | default: trip.places.size %}
+    <button class="travel-country" type="button" disabled data-map="{{ trip.map }}" data-pin="{{ trip.pin | default: trip.view | join: ',' }}" data-view="{{ trip.view | join: ',' }}" aria-pressed="false">
+      <span>{{ trip.country | escape }}</span>
+      <small>{% if count > 1 %}{{ count }} cities{% elsif trip.places.first.first != trip.country %}{{ trip.places.first.first | escape }}{% endif %}</small>
+    </button>
+    {% endfor %}
+  </div>
+  {% for trip in site.data.travel %}
+  <div class="travel-places" aria-label="{{ trip.country | escape }} destinations" role="group" hidden>
+    {% for place in trip.places %}
+    <button type="button" data-lon="{{ place[1] }}" data-lat="{{ place[2] }}" aria-pressed="false">{{ place[0] | escape }}</button>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>
+<script type="module" src="{{ '/assets/js/travel.js' | relative_url }}?v={{ site.asset_version }}"></script>

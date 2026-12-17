@@ -56,4 +56,6 @@ description: About Yichen You—education, research interests, and life beyond r
       </button>
     </figure>
   </div>
+
+  {% include travel.html %}
 </div>
