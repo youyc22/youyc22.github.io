@@ -115,9 +115,9 @@
         </a>  
         {% endif %}
 
-        {% if site.cv_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.cv_link | relative_url }}" target="_blank" rel="noopener" aria-label="Curriculum vitae">
-          <i class="ai ai-cv" style="font-size:1.3rem;"></i>
+        {% if page.url == "/" %}
+        <a style="margin: 0 5px 0 0" href="{{ '/assets/img/wechat.jpg' | relative_url }}" aria-label="WeChat" title="WeChat" aria-haspopup="dialog" aria-controls="wechat-dialog">
+          <i class="fab fa-weixin" aria-hidden="true"></i>
         </a>
         {% endif %}
 
@@ -139,7 +139,6 @@
         </a>
         {% endif %}
         </div>
-
       </header>
       <main id="main-content">
 
@@ -172,6 +171,14 @@
         <p class="image-lightbox__counter" aria-live="polite"></p>
       </div>
     </dialog>
+    {% if page.url == "/" %}
+    <dialog id="wechat-dialog" aria-label="WeChat QR code">
+      <form method="dialog">
+        <button class="image-lightbox__close" type="submit" aria-label="Close WeChat QR code"><span aria-hidden="true">×</span></button>
+      </form>
+      <img class="image-lightbox__image" alt="Scan to add me on WeChat">
+    </dialog>
+    {% endif %}
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     <script src="{{ "/assets/js/interactions.js" | relative_url }}?v={{ site.asset_version | url_encode }}"></script>
   </body>

@@ -66,6 +66,19 @@
     });
   }
 
+  const wechat = document.getElementById("wechat-dialog");
+  const wechatLink = document.querySelector('[aria-controls="wechat-dialog"]');
+  if (wechatLink && wechat?.showModal) {
+    wechatLink.addEventListener("click", (event) => {
+      event.preventDefault();
+      wechat.querySelector("img").src = wechatLink.href;
+      wechat.showModal();
+    });
+    wechat.addEventListener("click", (event) => {
+      if (event.target === wechat) wechat.close();
+    });
+  }
+
   if (!backToTop) return;
 
   const updateBackToTop = () => {

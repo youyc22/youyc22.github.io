@@ -41,6 +41,7 @@ description: About Yichen You—education, research interests, and life beyond r
 
 <div class="about-note">
   <p>I am originally from Pucheng, Shaanxi.</p>
+  <p>My MBTI type is ISFJ, but I’m always happy to chat with people from different backgrounds and make new friends.</p>
   <p>Outside research, I enjoy movies, badminton, working out, and traveling.</p>
   <p>I also enjoy collecting delightfully impractical little things—fridge magnets from different places and the tiny ducks from LINLEE Lemon Tea.</p>
 

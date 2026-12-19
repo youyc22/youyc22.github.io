@@ -490,6 +490,10 @@
   line-height: 1.72;
 }
 
+.profile-lead strong a {
+  font-weight: 600;
+}
+
 .about-focus {
   margin-bottom: 0;
   padding: 14px 16px;
@@ -1278,10 +1282,6 @@ body {
     flex: 0 0 auto;
     padding: 8px 7px;
     font-size: 0.8rem;
-  }
-
-  .site-nav__links a:last-child {
-    display: none;
   }
 
   .publication-card {
